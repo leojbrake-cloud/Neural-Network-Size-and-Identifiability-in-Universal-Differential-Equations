@@ -1,14 +1,14 @@
 # Dissertation-Neural-Network-Size-and-Identifiability-in-Universal-Differential-Equations
 
 In scientific modelling, data-driven methods are becoming more prominent due to
-neural networks’ ability to accurately interpret vast quantities of data whilst nav
-igating noise, an issue problematic for traditional mechanistic methods. However,
+neural networks’ ability to accurately interpret vast quantities of data whilst navigating
+noise, an issue problematic for traditional mechanistic methods. However,
 within this context, little exploration into the effects of network architecture has
-been conducted. In fact, many studies are conducted without adequate considera
-tion of the effects of network architecture on their findings. In this study, we assess
+been conducted. In fact, many studies are conducted without adequate consideration 
+of the effects of network architecture on their findings. In this study, we assess
 the impact of network size, a key architectural component, on identifiability in the
-context of universal differential equations (UDEs). We proceed by assessing the like
-lihood of convergence to the underlying model. We found that increased network
+context of universal differential equations (UDEs). We proceed by assessing the likelihood
+of convergence to the underlying model. We found that increased network
 size increased the probability of convergence regardless of training data quality. In
 our first model, networks with as few as 6 hidden neurons can achieve near-certain
 convergence. Next, we construct 95% confidence intervals of the underlying model
